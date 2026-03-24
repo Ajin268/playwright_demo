@@ -1,0 +1,17 @@
+{
+  "name": "nopcommerce-playwright-ts",
+  "version": "1.0.0",
+  "description": "Beginner-friendly Playwright TypeScript automation framework for demo.nopcommerce.com",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen https://demo.nopcommerce.com/"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.53.0",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.8.3"
+  }
+}
